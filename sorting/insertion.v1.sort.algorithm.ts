@@ -105,3 +105,25 @@ function insertionSort(list: number[]) {
 }
 
 console.log(insertionSort([2,3,6,5,4,8]));
+
+/*
+function insertionSortShifted(list: number[]): number[] {
+    if (!Array.isArray(list) || list.length <= 1) {
+        return list;
+    }
+
+    for (let currentIndex = 1; currentIndex < list.length; currentIndex++) {
+        const key = list[currentIndex];
+        let previousIndex = currentIndex - 1;
+
+        while (previousIndex >= 0 && list[previousIndex] > key) {
+            list[previousIndex + 1] = list[previousIndex];
+            previousIndex -= 1;
+        }
+
+        list[previousIndex + 1] = key;
+    }
+
+    return list;
+}
+*/
